@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SPARKORA™ Radiance Shimmer Body Glitter Spray | Silvery &amp; Pink</title>
+  <meta
+    name="description"
+    content="Meet the SPARKORA™ Radiance Shimmer Body Glitter Spray — add an irresistible touch of sparkle to your look in Silvery and Pink."
+  />
+  <meta
+    name="keywords"
+    content="Shimmer Glitter Spray, Body Glitter Spray, Pink Glitter Spray, Silver Glitter Spray, Glitter Spray for Parties, Shimmer Body Spray, SPARKORA"
+  />
+  <meta name="theme-color" content="#171421" />
+
+  <meta property="og:type" content="product" />
+  <meta property="og:title" content="SPARKORA™ Radiance Shimmer Body Glitter Spray — Let Your Glow Speak" />
+  <meta
+    property="og:description"
+    content="Add an irresistible touch of sparkle to your look with SPARKORA's beautiful shimmering glitter spray in Silvery and Pink."
+  />
+  <meta property="og:image" content="Images/Sparkora_Glitter_Spray_Glow_Ad.png" />
+
+  <script type="application/ld+json" id="product-jsonld">
+    {
+      "@context": "https://schema.org/",
+      "@type": "Product",
+      "name": "SPARKORA™ Radiance Shimmer Body Glitter Spray",
+      "image": [
+        "Images/Sparkora_Glitter_Spray_Glow_Ad.png",
+        "Images/SPARKORA_shimmer_glitter_spray_a…_43ed30bd_2K.jpg",
+        "Images/Create_product_comparison_advert…_e14ef6be_2K.jpg"
+      ],
+      "description": "Add an irresistible touch of sparkle to your look with SPARKORA's beautiful shimmering glitter spray. Available in Silvery and Pink.",
+      "brand": {
+        "@type": "Brand",
+        "name": "SPARKORA"
+      },
+      "offers": {
+        "@type": "Offer",
+        "priceCurrency": "USD",
+        "price": "34.99",
+        "availability": "https://schema.org/InStock"
+      }
+    }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- =======================================================================
+       SECTION 1 — ANNOUNCEMENT BAR
+  ======================================================================== -->
+  <div id="announcement-bar" class="announcement-bar" role="region" aria-label="Promotional announcement">
+    <div class="container announcement-inner">
+      <span class="announcement-sparkle" aria-hidden="true">✨</span>
+      <p id="announcement-text" class="announcement-text">
+        YOUR NEXT FAVORITE BEAUTY ESSENTIAL IS HERE
+      </p>
+      <span id="announcement-countdown" class="announcement-countdown" hidden></span>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       SECTION 2 — NAVIGATION HEADER
+  ======================================================================== -->
+  <header id="site-header" class="site-header">
+    <div class="container header-inner">
+      <button
+        type="button"
+        id="mobile-menu-toggle"
+        class="icon-btn mobile-only"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav-drawer"
+      >
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <line x1="3" y1="12" x2="21" y2="12" />
+          <line x1="3" y1="18" x2="21" y2="18" />
+        </svg>
+      </button>
+
+      <a href="#top" class="brand-logo-link" aria-label="SPARKORA Home">
+        <img
+          src="assets/sparkora-logo.png"
+          alt="SPARKORA"
+          class="brand-logo-img"
+          width="140"
+          height="66"
+        />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#product-section" class="nav-link">Shop</a>
+        <a href="#promo-banner-card" class="nav-link">Our Story</a>
+        <a href="#ugc-video-section" class="nav-link">See It In Action</a>
+        <a href="#reviews-section" class="nav-link">Reviews</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="icon-btn"
+          aria-label="Customer account"
+          data-open-modal="account-modal"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+            <circle cx="12" cy="7" r="4" />
+          </svg>
+        </button>
+
+        <button
+          type="button"
+          id="header-cart-btn"
+          class="icon-btn cart-trigger-btn"
+          aria-label="Open shopping cart"
+          aria-controls="cart-drawer"
+          aria-expanded="false"
+        >
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+            <line x1="3" y1="6" x2="21" y2="6" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span id="header-cart-count" class="cart-count-badge" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-nav-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="mobile-nav-drawer" class="mobile-nav-drawer" aria-hidden="true" aria-label="Mobile menu">
+    <div class="mobile-nav-header">
+      <img src="assets/sparkora-logo.png" alt="SPARKORA" class="mobile-nav-logo" />
+      <button type="button" id="mobile-menu-close" class="icon-btn" aria-label="Close navigation menu">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+    <nav class="mobile-nav-links">
+      <a href="#product-section" class="mobile-nav-link">Shop</a>
+      <a href="#promo-banner-card" class="mobile-nav-link">Our Story</a>
+      <a href="#ugc-video-section" class="mobile-nav-link">See It In Action</a>
+      <a href="#reviews-section" class="mobile-nav-link">Customer Reviews</a>
+    </nav>
+    <div class="mobile-nav-footer">
+      <p class="mobile-nav-slogan">LET YOUR GLOW SPEAK.</p>
+    </div>
+  </aside>
+
+  <main id="top">
+    <!-- =====================================================================
+         SECTION 05 — MAIN TWO-COLUMN PRODUCT AREA (50% LEFT / 50% RIGHT)
+         LEFT: Product Image Gallery ONLY (3 images, no videos)
+         RIGHT: Product Info, Price ($34.99), Variants, 3 Bundles, Gifts, CTA,
+                Promotional Banner, FAQs, UGC Videos (below FAQs), Comments
+    ====================================================================== -->
+    <section id="product-section" class="product-section">
+      <div class="container product-grid">
+        <!-- LEFT COLUMN: PRODUCT IMAGE GALLERY (STICKY ON DESKTOP) -->
+        <div class="product-gallery-col">
+          <div class="gallery-sticky">
+            <div class="gallery-main-frame" id="gallery-main-frame">
+              <div id="gallery-stage" class="gallery-stage" aria-live="polite"></div>
+
+              <button type="button" id="gallery-prev" class="gallery-arrow gallery-arrow-prev" aria-label="Previous product image">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="15 18 9 12 15 6" />
+                </svg>
+              </button>
+              <button type="button" id="gallery-next" class="gallery-arrow gallery-arrow-next" aria-label="Next product image">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                  <polyline points="9 18 15 12 9 6" />
+                </svg>
+              </button>
+
+              <button type="button" id="gallery-zoom-btn" class="gallery-zoom-btn" aria-label="Expand image in lightbox">
+                <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="11" cy="11" r="8" />
+                  <line x1="21" y1="21" x2="16.65" y2="16.65" />
+                  <line x1="11" y1="8" x2="11" y2="14" />
+                  <line x1="8" y1="11" x2="14" y2="11" />
+                </svg>
+              </button>
+
+              <div class="gallery-counter" id="gallery-counter">1 / 3</div>
+            </div>
+
+            <!-- 3 Image Thumbnails Only -->
+            <div class="gallery-thumbs" id="gallery-thumbs" role="tablist" aria-label="Product image thumbnails"></div>
+          </div>
+        </div>
+
+        <!-- RIGHT COLUMN: COMPLETE PURCHASE + PROMO + FAQ + UGC + COMMENTS FLOW -->
+        <div class="product-right-col">
+          <!-- Genuine Review Rating Row (hidden or clean prompt when 0 genuine reviews) -->
+          <a href="#reviews-section" class="product-rating-row" id="product-rating-row">
+            <span class="rating-stars" id="hero-rating-stars" aria-hidden="true"></span>
+            <span class="rating-text" id="hero-rating-text">Customer Reviews</span>
+          </a>
+
+          <h1 class="product-title">SPARKORA™ Radiance Shimmer Body Glitter Spray</h1>
+
+          <p class="product-short-desc">
+            Add an irresistible touch of sparkle to your look with SPARKORA's beautiful shimmering glitter spray.
+          </p>
+
+          <!-- 4 Benefit Points (2x2 compact grid like reference) -->
+          <div class="benefits-grid" aria-label="Product highlights">
+            <div class="benefit-pill">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8z" />
+                </svg>
+              </span>
+              <span>Beautiful Shimmer Finish</span>
+            </div>
+            <div class="benefit-pill">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="12" cy="12" r="3" />
+                  <path d="M12 2v3M12 19v3M4.93 4.93l2.12 2.12M16.95 16.95l2.12 2.12M2 12h3M19 12h3M4.93 19.07l2.12-2.12M16.95 7.05l2.12-2.12" />
+                </svg>
+              </span>
+              <span>Fine Glitter Particles</span>
+            </div>
+            <div class="benefit-pill">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M7 9h10v11a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2V9z" />
+                  <path d="M9 9V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4" />
+                </svg>
+              </span>
+              <span>Convenient Spray Application</span>
+            </div>
+            <div class="benefit-pill">
+              <span class="benefit-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <circle cx="9" cy="12" r="5" />
+                  <circle cx="15" cy="12" r="5" />
+                </svg>
+              </span>
+              <span>Two Stunning Shades</span>
+            </div>
+          </div>
+
+          <!-- SECTION 06 — FIXED SINGLE-BOTTLE PRICE ($34.99 USD) -->
+          <div class="product-price-block" id="product-price-block">
+            <span class="price-current" id="main-price-current">$34.99</span>
+            <span class="price-currency">USD</span>
+            <span class="price-compare" id="main-price-compare" hidden></span>
+            <span class="price-save-badge" id="main-price-badge" hidden></span>
+          </div>
+
+          <!-- VARIANT SELECTOR (SILVERY / PINK) -->
+          <div class="selector-block">
+            <div class="selector-header">
+              <span class="selector-label">SHADE: <strong id="selected-variant-label">SILVERY</strong></span>
+              <span class="inventory-status" id="variant-inventory-status"></span>
+            </div>
+            <div class="variant-grid" id="variant-selector-grid" role="radiogroup" aria-label="Select shade"></div>
+          </div>
+
+          <!-- SECTION 07 — BUNDLE SELECTOR (BUY 1 / BUY 2 / BUY 3) -->
+          <div class="selector-block">
+            <div class="selector-header">
+              <span class="selector-label">CHOOSE YOUR BUNDLE</span>
+              <span class="selector-sub">Mix &amp; match Silvery and Pink</span>
+            </div>
+            <div class="bundle-list" id="bundle-selector-list" role="radiogroup" aria-label="Select bundle quantity"></div>
+          </div>
+
+          <!-- SECTION 08 — FREE GIFTS / ORDER EXTRAS (Hidden unless configured) -->
+          <div id="free-gift-section" class="free-gift-card" hidden>
+            <div class="free-gift-header">
+              <span class="free-gift-icon" aria-hidden="true">🎁</span>
+              <h2 class="free-gift-title">A LITTLE EXTRA FOR YOUR ORDER</h2>
+            </div>
+            <div id="free-gift-list" class="free-gift-list"></div>
+          </div>
+
+          <!-- SECTION 09 — ADD TO CART & SHIPPING INFORMATION -->
+          <div class="atc-block" id="main-atc-block">
+            <button type="button" id="main-add-to-cart-btn" class="btn-primary-atc">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+                <line x1="3" y1="6" x2="21" y2="6" />
+                <path d="M16 10a4 4 0 0 1-8 0" />
+              </svg>
+              <span>ADD TO CART</span>
+              <span class="atc-btn-divider" aria-hidden="true">•</span>
+              <span id="atc-btn-price">$69.98</span>
+            </button>
+
+            <p class="atc-reassurance">Secure checkout • Easy ordering</p>
+
+            <div class="atc-meta-box">
+              <div id="shipping-threshold-note" class="atc-meta-item" hidden>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="1" y="3" width="15" height="13" />
+                  <polygon points="16 8 20 8 23 11 23 16 16 16 16 8" />
+                  <circle cx="5.5" cy="18.5" r="2.5" />
+                  <circle cx="18.5" cy="18.5" r="2.5" />
+                </svg>
+                <span id="shipping-threshold-text"></span>
+              </div>
+              <div id="delivery-estimate-note" class="atc-meta-item" hidden>
+                <span id="delivery-estimate-text"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECTION 10 — PROMOTIONAL IMAGE BANNER (Directly beneath purchase area in right column) -->
+          <div id="promo-banner-card" class="right-promo-banner">
+            <div class="promo-glow-left" aria-hidden="true"></div>
+            <div class="promo-glow-right" aria-hidden="true"></div>
+            <div class="promo-particles" aria-hidden="true"></div>
+            <div class="right-promo-inner">
+              <img src="assets/sparkora-logo-light.png" alt="SPARKORA" class="right-promo-logo" loading="lazy" />
+              <p class="right-promo-kicker">YOUR GLOW. YOUR MOMENT.</p>
+              <h2 class="right-promo-title">LET YOUR GLOW SPEAK.</h2>
+              <p class="right-promo-sub">Your next unforgettable look starts with a little sparkle.</p>
+            </div>
+          </div>
+
+          <!-- SECTION 11 — FAQ SECTION (Right-hand column after promotional banner) -->
+          <div id="product-faq" class="right-faq-block">
+            <div class="accordion-list" data-accordion-group>
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>What is SPARKORA Shimmer Glitter Spray?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    SPARKORA™ Radiance Shimmer Body Glitter Spray is a spray-on glitter finish designed to add a luminous touch of sparkle to your look for parties, festivals, nights out, and special celebrations.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>What is the difference between Silvery and Pink?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    <strong>SILVERY</strong> provides a crisp silver glitter aesthetic for bright, moonlight-inspired shimmer, while <strong>PINK</strong> delivers a radiant pink glitter aesthetic for warm, playful glamour.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>How do I use the glitter spray?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    1. Shake the can vigorously before use to evenly distribute the shimmer and glitter. 2. Hold 20–30 cm (8–12 inches) away and spray evenly in short bursts, avoiding the face and eyes. 3. Allow to dry for a few seconds to reveal your sparkle.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>What occasions can I use it for?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    It is ideal for parties, music festivals, concerts, birthdays, celebrations, nights out, and special events whenever you want an eye-catching shimmer finish.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>Can I purchase both shades?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    Yes! Select the <strong>BUY 2</strong> or <strong>BUY 3</strong> bundle above and choose Silvery or Pink for each individual bottle.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>What surfaces is the product designed for?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    Following the product guide, it creates a sparkling glitter finish on hair, body areas (such as shoulders and collarbones, avoiding face and eyes), and craft or decorative surfaces. Test on a small area before applying to fabrics.
+                  </p>
+                </div>
+              </div>
+
+              <div class="accordion-item">
+                <button type="button" class="accordion-trigger" aria-expanded="false">
+                  <span>How should I store the spray?</span>
+                  <span class="accordion-icon" aria-hidden="true">+</span>
+                </button>
+                <div class="accordion-panel" hidden>
+                  <p>
+                    Use in well-ventilated areas and keep out of reach of children. Store upright in a cool, dry place away from direct sunlight, heat, and open flames.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- SECTION 12 — UGC VIDEO SECTION (MANDATORY: DIRECTLY BELOW FAQ) -->
+          <div id="ugc-video-section" class="right-ugc-section">
+            <div class="right-section-header">
+              <h2 class="right-section-title">SEE THE SPARKLE IN ACTION</h2>
+              <p class="right-section-sub">Discover how SPARKORA brings a little extra glow to every moment.</p>
+            </div>
+            <div id="ugc-video-grid" class="ugc-video-grid"></div>
+          </div>
+
+          <!-- SECTION 13 — CUSTOMER COMMENTS & SOCIAL PROOF (BELOW UGC) -->
+          <div id="social-proof-comments" class="right-comments-section">
+            <div class="right-section-header">
+              <h2 class="right-section-title">WHAT PEOPLE ARE SAYING</h2>
+              <span class="dev-preview-tag">Development Preview — Sample Comments</span>
+            </div>
+            <div id="comments-cards-list" class="comments-cards-list"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 14 — WHY CHOOSE SPARKORA? (Full-width split matching reference)
+    ====================================================================== -->
+    <section id="why-sparkora" class="comparison-section">
+      <div class="container comparison-split">
+        <div class="comparison-intro">
+          <p class="section-eyebrow">THE SPARKORA DIFFERENCE</p>
+          <h2 class="section-title">WHY CHOOSE SPARKORA?</h2>
+          <p class="section-subtitle">
+            Because every detail of your glow matters. Compare SPARKORA™ Radiance Shimmer Body Glitter Spray with ordinary alternatives.
+          </p>
+        </div>
+
+        <div class="comparison-table-wrap">
+          <table class="comparison-table">
+            <thead>
+              <tr>
+                <th class="col-feature">Feature</th>
+                <th class="col-sparkora">
+                  <span class="comp-brand-pill">SPARKORA</span>
+                </th>
+                <th class="col-other">Ordinary Alternatives</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Two available glitter shades (Silvery &amp; Pink)</td>
+                <td class="col-sparkora"><span class="check-yes" aria-label="Included">✓</span></td>
+                <td class="col-other"><span class="check-no">—</span></td>
+              </tr>
+              <tr>
+                <td>Convenient spray format</td>
+                <td class="col-sparkora"><span class="check-yes" aria-label="Included">✓</span></td>
+                <td class="col-other"><span class="check-no">—</span></td>
+              </tr>
+              <tr>
+                <td>Dedicated beauty branding &amp; guide</td>
+                <td class="col-sparkora"><span class="check-yes" aria-label="Included">✓</span></td>
+                <td class="col-other"><span class="check-no">—</span></td>
+              </tr>
+              <tr>
+                <td>Multi-bottle mix-and-match options</td>
+                <td class="col-sparkora"><span class="check-yes" aria-label="Included">✓</span></td>
+                <td class="col-other"><span class="check-no">—</span></td>
+              </tr>
+              <tr>
+                <td>Direct brand customer support</td>
+                <td class="col-sparkora"><span class="check-yes" aria-label="Included">✓</span></td>
+                <td class="col-other"><span class="check-no">—</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 15 — SECOND FAQ SECTION
+    ====================================================================== -->
+    <section id="order-faq" class="faq-section-full">
+      <div class="container faq-container">
+        <div class="section-heading-wrap">
+          <p class="section-eyebrow">ORDERING &amp; POLICIES</p>
+          <h2 class="section-title">MORE QUESTIONS ANSWERED</h2>
+        </div>
+
+        <div class="accordion-list" data-accordion-group>
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Is SPARKORA suitable for parties and celebrations?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Yes — SPARKORA™ Radiance Shimmer Body Glitter Spray is crafted for parties, festivals, birthdays, and special celebrations where you want a shimmering glitter finish.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What comes inside the package?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Your package contains the exact quantity of SPARKORA™ Radiance Shimmer Body Glitter Spray bottles (1, 2, or 3) in the Silvery and/or Pink shades you selected.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>Can I mix both shades in one order?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Yes. Choose the BUY 2 or BUY 3 bundle and select Silvery or Pink for each individual bottle.
+              </p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>How long does shipping take?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p id="faq-shipping-answer"></p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>What is your return policy?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p id="faq-return-answer"></p>
+            </div>
+          </div>
+
+          <div class="accordion-item">
+            <button type="button" class="accordion-trigger" aria-expanded="false">
+              <span>How can I contact customer support?</span>
+              <span class="accordion-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="accordion-panel" hidden>
+              <p>
+                Contact our support team anytime at <a href="mailto:admin@toumitrading.org" id="faq-support-email">admin@toumitrading.org</a>.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 16 — GUARANTEE / CUSTOMER REASSURANCE
+    ====================================================================== -->
+    <section id="confidence-section" class="confidence-section">
+      <div class="container">
+        <div class="confidence-banner-card">
+          <img src="assets/sparkora-logo.png" alt="SPARKORA" class="confidence-emblem" loading="lazy" />
+          <h2 class="section-title">SHOP WITH CONFIDENCE</h2>
+          <p class="confidence-lead">
+            Every SPARKORA order is backed by transparent policies and attentive customer care.
+          </p>
+
+          <div class="confidence-grid">
+            <article class="confidence-item">
+              <h3>Secure Checkout</h3>
+              <p>Encrypted payment processing with trusted card and express checkout options.</p>
+            </article>
+            <article class="confidence-item">
+              <h3>Customer Support</h3>
+              <p>Reach our support team directly for product guidance and order help.</p>
+            </article>
+            <article class="confidence-item">
+              <h3>Shipping Information</h3>
+              <p id="confidence-shipping-copy"></p>
+            </article>
+            <article class="confidence-item">
+              <h3 id="confidence-return-title">Return Policy</h3>
+              <p id="confidence-return-copy"></p>
+            </article>
+          </div>
+
+          <a href="#product-section" class="btn-confidence-cta">CHOOSE YOUR SHADE</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECTION 17 — CUSTOMER REVIEWS
+    ====================================================================== -->
+    <section id="reviews-section" class="reviews-section">
+      <div class="container">
+        <div class="section-heading-wrap">
+          <p class="section-eyebrow">FEEDBACK &amp; RATINGS</p>
+          <h2 class="section-title">CUSTOMER REVIEWS</h2>
+        </div>
+
+        <div class="reviews-summary-card">
+          <div class="reviews-overview">
+            <div class="reviews-score-num" id="reviews-avg-score">—</div>
+            <div class="reviews-stars-lg" id="reviews-avg-stars" aria-hidden="true">☆☆☆☆☆</div>
+            <p class="reviews-total-count" id="reviews-total-count">0 Genuine Reviews</p>
+          </div>
+
+          <div class="reviews-distribution" id="reviews-distribution"></div>
+
+          <div class="reviews-cta-col">
+            <p class="reviews-invite">Live rating is calculated solely from genuine submitted reviews.</p>
+            <button type="button" id="toggle-review-form-btn" class="btn-outline-plum">
+              Write a Review
+            </button>
+          </div>
+        </div>
+
+        <form id="review-submit-form" class="review-form-card" hidden>
+          <h3>Submit Your Review</h3>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="review-author">Your Name</label>
+              <input type="text" id="review-author" required placeholder="Enter your name" />
+            </div>
+            <div class="form-field">
+              <label for="review-shade">Shade</label>
+              <select id="review-shade">
+                <option value="SILVERY">SILVERY</option>
+                <option value="PINK">PINK</option>
+                <option value="SILVERY & PINK">SILVERY &amp; PINK</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="review-rating">Rating</label>
+              <select id="review-rating">
+                <option value="5">5 Stars</option>
+                <option value="4">4 Stars</option>
+                <option value="3">3 Stars</option>
+                <option value="2">2 Stars</option>
+                <option value="1">1 Star</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label for="review-title">Title</label>
+              <input type="text" id="review-title" required placeholder="Summarize your experience" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="review-body">Your Review</label>
+            <textarea id="review-body" rows="3" required placeholder="Share your experience with SPARKORA..."></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn-primary-sm">Post Review</button>
+            <button type="button" id="cancel-review-form-btn" class="btn-text">Cancel</button>
+          </div>
+        </form>
+
+        <div id="reviews-list" class="reviews-list"></div>
+        <div id="reviews-pagination" class="reviews-pagination"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =======================================================================
+       SECTION 18 — STICKY PRODUCT PURCHASE BAR
+  ======================================================================== -->
+  <div id="sticky-atc-bar" class="sticky-atc-bar" aria-hidden="true">
+    <div class="container sticky-atc-inner">
+      <div class="sticky-atc-info">
+        <img id="sticky-atc-thumb" src="assets/variant-silvery.jpg" alt="SPARKORA Shimmer Glitter Spray" class="sticky-atc-thumb" />
+        <div class="sticky-atc-text">
+          <div class="sticky-atc-title">SPARKORA™ Radiance Shimmer Body Glitter Spray</div>
+          <div class="sticky-atc-variant" id="sticky-atc-variant">BUY 2 • 2 × SILVERY</div>
+        </div>
+      </div>
+
+      <div class="sticky-atc-actions">
+        <span class="sticky-atc-price" id="sticky-atc-price">$69.98</span>
+        <button type="button" id="sticky-add-to-cart-btn" class="btn-sticky-atc">
+          ADD TO CART
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =======================================================================
+       SECTION 19 — SHOPPING CART DRAWER
+  ======================================================================== -->
+  <div id="cart-backdrop" class="drawer-backdrop" hidden></div>
+  <aside id="cart-drawer" class="cart-drawer" role="dialog" aria-modal="true" aria-labelledby="cart-drawer-title" aria-hidden="true">
+    <div class="cart-header">
+      <div class="cart-header-title-wrap">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z" />
+          <line x1="3" y1="6" x2="21" y2="6" />
+          <path d="M16 10a4 4 0 0 1-8 0" />
+        </svg>
+        <h2 id="cart-drawer-title" class="cart-title">YOUR CART</h2>
+        <span id="cart-drawer-count" class="cart-drawer-count">(0)</span>
+      </div>
+      <button type="button" id="cart-close-btn" class="icon-btn" aria-label="Close shopping cart">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <line x1="18" y1="6" x2="6" y2="18" />
+          <line x1="6" y1="6" x2="18" y2="18" />
+        </svg>
+      </button>
+    </div>
+
+    <div id="cart-reservation-bar" class="cart-reservation-bar" hidden>
+      <span class="cart-reservation-dot" aria-hidden="true"></span>
+      <span class="cart-reservation-text">
+        Your order is reserved for
+        <strong id="cart-reservation-timer" class="cart-reservation-timer">05:00</strong>
+      </span>
+    </div>
+
+    <div id="cart-shipping-bar" class="cart-shipping-bar" hidden>
+      <p id="cart-shipping-message" class="cart-shipping-message"></p>
+      <div class="cart-shipping-track">
+        <div id="cart-shipping-fill" class="cart-shipping-fill" style="width: 0%"></div>
+      </div>
+    </div>
+
+    <div class="cart-trustpilot-wrap">
+      <img
+        src="assets/sparkora-trustpilot.jpg"
+        alt="SPARKORA 5-Star Trustpilot Customer Reviews"
+        class="trustpilot-badge-img"
+        loading="lazy"
+      />
+    </div>
+
+    <div class="cart-body">
+      <div id="cart-items-list" class="cart-items-list"></div>
+
+      <div id="cart-upsells-section" class="cart-upsells-section" hidden>
+        <h3 class="cart-upsells-title">PAIRS WITH YOUR ORDER</h3>
+        <div id="cart-upsells-carousel" class="cart-upsells-carousel"></div>
+      </div>
+    </div>
+
+    <div class="cart-footer" id="cart-footer">
+      <div class="cart-discount-accordion">
+        <button type="button" id="discount-accordion-toggle" class="cart-discount-toggle" aria-expanded="false">
+          <span>Have a discount code?</span>
+          <span id="discount-accordion-arrow" aria-hidden="true">+</span>
+        </button>
+        <div id="discount-accordion-panel" class="cart-discount-panel" hidden>
+          <form id="discount-code-form" class="discount-form">
+            <input type="text" id="discount-code-input" placeholder="Enter discount code" aria-label="Discount code" />
+            <button type="submit" class="btn-apply-code">Apply</button>
+          </form>
+          <p id="discount-feedback" class="discount-feedback" aria-live="polite"></p>
+        </div>
+      </div>
+
+      <div class="cart-summary-rows">
+        <div class="cart-summary-row">
+          <span>Subtotal</span>
+          <span id="cart-subtotal-val">$0.00</span>
+        </div>
+        <div class="cart-summary-row cart-summary-discount" id="cart-bundle-discount-row" hidden>
+          <span>Bundle Savings</span>
+          <span id="cart-bundle-discount-val">-$0.00</span>
+        </div>
+        <div class="cart-summary-row cart-summary-discount" id="cart-discount-row" hidden>
+          <span id="cart-discount-label">Promo Discount</span>
+          <span id="cart-discount-val">-$0.00</span>
+        </div>
+        <div class="cart-summary-row">
+          <span>Shipping</span>
+          <span id="cart-shipping-val">—</span>
+        </div>
+        <div class="cart-summary-row cart-summary-total">
+          <span>Total</span>
+          <span id="cart-total-val">$0.00</span>
+        </div>
+      </div>
+
+      <button type="button" id="cart-checkout-btn" class="btn-checkout-secure">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <rect x="3" y="11" width="18" height="11" rx="2" ry="2" />
+          <path d="M7 11V7a5 5 0 0 1 10 0v4" />
+        </svg>
+        <span>CHECKOUT SECURELY</span>
+      </button>
+      <p id="cart-delivery-estimate" class="cart-delivery-estimate" hidden></p>
+      <div id="cart-payment-badges" class="cart-payment-badges"></div>
+    </div>
+  </aside>
+
+  <!-- =======================================================================
+       SECTION 20 — DARK PLUM FOOTER
+  ======================================================================== -->
+  <footer id="footer" class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand-col">
+        <img src="assets/sparkora-logo-light.png" alt="SPARKORA" class="footer-logo" loading="lazy" />
+        <p class="footer-slogan">LET YOUR GLOW SPEAK.</p>
+        <p class="footer-desc">
+          Premium, accessible beauty crafted to add an irresistible touch of sparkle to your celebrations, festivals, and special moments.
+        </p>
+        <div class="footer-socials" aria-label="Social media">
+          <a href="#footer" class="social-pill">Instagram</a>
+          <a href="#footer" class="social-pill">TikTok</a>
+          <a href="#footer" class="social-pill">Pinterest</a>
+        </div>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Shop</h3>
+        <ul>
+          <li><a href="#product-section">SPARKORA™ Glitter Spray</a></li>
+          <li><a href="#ugc-video-section">See It In Action</a></li>
+          <li><a href="#reviews-section">Customer Reviews</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Policies</h3>
+        <ul>
+          <li><button type="button" class="footer-link-btn" data-policy="shipping">Shipping Policy</button></li>
+          <li><button type="button" class="footer-link-btn" data-policy="return">Returns and Refunds</button></li>
+          <li><button type="button" class="footer-link-btn" data-policy="privacy">Privacy Policy</button></li>
+          <li><button type="button" class="footer-link-btn" data-policy="terms">Terms and Conditions</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-links-col">
+        <h3>Customer Care</h3>
+        <ul>
+          <li><a href="mailto:admin@toumitrading.org" id="footer-support-email">admin@toumitrading.org</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>&copy; <span id="footer-year"></span> SPARKORA. All rights reserved.</p>
+      <p>Use in well-ventilated areas. Keep out of reach of children.</p>
+    </div>
+  </footer>
+
+  <!-- =======================================================================
+       MODALS
+  ======================================================================== -->
+  <div id="lightbox-modal" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-label="Product image zoom">
+    <div class="lightbox-content">
+      <button type="button" class="lightbox-close" id="lightbox-close" aria-label="Close image zoom">&times;</button>
+      <img id="lightbox-img" src="" alt="" />
+    </div>
+  </div>
+
+  <div id="checkout-modal" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-labelledby="checkout-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="checkout-modal-title">Secure Checkout</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close checkout">&times;</button>
+      </div>
+      <div class="modal-body">
+        <form id="checkout-form" class="checkout-form">
+          <div class="checkout-summary-box" id="checkout-summary-box"></div>
+          <div class="form-grid">
+            <div class="form-field">
+              <label for="checkout-name">Full Name</label>
+              <input type="text" id="checkout-name" required placeholder="Jane Doe" />
+            </div>
+            <div class="form-field">
+              <label for="checkout-email">Email Address</label>
+              <input type="email" id="checkout-email" required placeholder="jane@example.com" />
+            </div>
+          </div>
+          <div class="form-field">
+            <label for="checkout-address">Shipping Address</label>
+            <input type="text" id="checkout-address" required placeholder="Street, City, Postal Code, Country" />
+          </div>
+          <div class="form-field">
+            <label for="checkout-payment">Payment Method</label>
+            <select id="checkout-payment"></select>
+          </div>
+          <button type="submit" class="btn-checkout-secure">Place Order</button>
+        </form>
+        <div id="checkout-confirmation" class="checkout-confirmation" hidden></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="policy-modal" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-labelledby="policy-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="policy-modal-title">Policy</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close policy">&times;</button>
+      </div>
+      <div class="modal-body">
+        <p id="policy-modal-content" class="policy-copy"></p>
+      </div>
+    </div>
+  </div>
+
+  <div id="account-modal" class="modal-overlay" hidden aria-hidden="true" role="dialog" aria-labelledby="account-modal-title">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h2 id="account-modal-title">Your SPARKORA Orders</h2>
+        <button type="button" class="modal-close" data-close-modal aria-label="Close account">&times;</button>
+      </div>
+      <div class="modal-body" id="account-orders-list"></div>
+    </div>
+  </div>
+
+  <script src="js/store-config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
