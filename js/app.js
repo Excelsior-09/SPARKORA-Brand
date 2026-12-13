@@ -495,7 +495,7 @@
     // Sticky bar sync
     const shadeCounts = summarizeShades(state.bundleBottleShades);
     document.getElementById('sticky-atc-thumb').src = variant.image;
-    document.getElementById('sticky-atc-variant').textContent = `${bundle.name} • ${shadeCounts}`;
+    document.getElementById('sticky-atc-variant').textContent = `${shadeCounts}`;
     document.getElementById('sticky-atc-price').textContent = formatMoney(priceInfo.sellingTotal);
 
     // Shipping & Delivery Meta
@@ -580,13 +580,20 @@
     }, 1000);
   }
 
+  let isAddingToCart = false;
+
   function addCurrentSelectionToCart() {
+    if (isAddingToCart) return;
     const bundle = getSelectedBundle();
     const variant = getSelectedVariant();
     if (!variant.inStock) {
       alert('This shade is currently out of stock.');
       return;
     }
+    isAddingToCart = true;
+    setTimeout(() => {
+      isAddingToCart = false;
+    }, 350);
     syncBundleShadesLength();
     const priceInfo = computeBundlePricing(bundle);
     const perBottleSelling = +(priceInfo.sellingTotal / bundle.quantity).toFixed(2);
