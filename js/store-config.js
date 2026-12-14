@@ -116,7 +116,7 @@ window.SPARKORA_CONFIG = {
         bundlePrice: 64.99,
         savingsAmount: 4.99,
         perBottlePrice: 32.50,
-        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6Im5wUEU0MDd1aUp4aW5EMDVkQnYraWc9PSIsInZhbHVlIjoiTkxnajVxWjZncDE0anYwSG1xMkk5U1hUa00xZ0I1a3Q0WmYzVXVXb3h5YUJPcVJkcEs0SEtjaHdHSWNIOHJVViIsIm1hYyI6ImU0MGE2MTAzMWU1NzEyYjIzOWFmYzk1OTc2YzY5YWRhMjdlYWFhOGMxY2Q5MWZiODhjZjQwODhhYTMzMjUyYTUiLCJ0YWciOiIifQ==/checkout/345733624707ebd06fe0402a85ab82b35139273652ba1acd324424843fa89989"
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6IndzcVkyYUJMTGJISXdXNUd2RmRQK1E9PSIsInZhbHVlIjoiYzZTRFNFbjFBSFZ0N3hwS3hOTURBbysxTXBzNlhDN0U4TjNtVkZ3MUcvZ3RtU0Z2dkEwZXB4a0ZBQ2czb2VtQSIsIm1hYyI6IjU2MmFjNDJiNzNmYWNlODYwYWU0ZjFjMDMwNjBmNzRhZWNlZTk0ODJhOThkMjNkYjU0YjQxYTk4MmYzNzNhNjIiLCJ0YWciOiIifQ==/checkout/503c2e61acb5fba634eb722c873b13a299def9e969d5a6727c585f2c607ea6fc"
       },
       {
         id: "buy3",
