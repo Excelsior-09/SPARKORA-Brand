@@ -664,10 +664,14 @@ a {
   transition: border-color 0.2s ease, box-shadow 0.2s ease;
 }
 
+.bundle-card[data-bundle-id="buy3"] {
+  border-color: #D8CCF0;
+}
+
 .bundle-card.is-selected {
   border-color: var(--fuchsia);
   background: linear-gradient(180deg, #FFF9FD 0%, #FFFFFF 100%);
-  box-shadow: 0 6px 20px rgba(217, 76, 169, 0.12);
+  box-shadow: 0 6px 20px rgba(217, 76, 169, 0.14);
 }
 
 .bundle-badge {
@@ -683,8 +687,38 @@ a {
   border-radius: var(--radius-pill);
 }
 
+.bundle-badge-value {
+  background: #3A2A5E;
+}
+
 .bundle-card.is-selected .bundle-badge {
   background: var(--gradient-cta);
+}
+
+.bundle-title-row {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  flex-wrap: wrap;
+}
+
+.bundle-discount-pill {
+  display: inline-block;
+  padding: 2px 7px;
+  border-radius: var(--radius-pill);
+  background: var(--pearl);
+  border: 1px solid var(--lavender);
+  color: var(--plum);
+  font-size: 0.66rem;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.bundle-per-bottle {
+  display: block;
+  font-size: 0.7rem;
+  font-weight: 600;
+  color: var(--text-muted);
 }
 
 .bundle-top-row {

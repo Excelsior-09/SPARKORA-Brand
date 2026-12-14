@@ -93,26 +93,44 @@ window.SPARKORA_CONFIG = {
       {
         id: "buy1",
         name: "BUY 1",
+        label: "SINGLE BOTTLE",
         subtitle: "1 × SPARKORA Glitter Spray",
         quantity: 1,
-        badge: null,
-        bundleDiscountPercent: 0
+        badge: "SINGLE BOTTLE",
+        discountBadge: null,
+        originalPrice: 34.99,
+        bundlePrice: 34.99,
+        savingsAmount: 0,
+        perBottlePrice: 34.99,
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik5ZYzUweDZ5VUg3ZnZQOUFaQWNmL0E9PSIsInZhbHVlIjoiT0dkbXdOemh0encyMDlPYWlkRjErLzZDS29JOXN0RW92aXVsL05SbU5tbUVkSjZWMjRJZHF0ZGlIM2hJZE9OaSIsIm1hYyI6IjkyODUwN2FlZTU0MjEwMzI4ODE5NTRlZDMwNWIxYmMyYWFkYTJkZjhlMjAzNzIyMDdlZGFiOTY4ZGM1MWMwMTYiLCJ0YWciOiIifQ==/checkout/721d5b66365237b44871f04dc26fccab96e3f4c8385efbad1519f8ded24a570f"
       },
       {
         id: "buy2",
         name: "BUY 2",
+        label: "MOST POPULAR",
         subtitle: "2 × SPARKORA Glitter Spray",
         quantity: 2,
         badge: "MOST POPULAR",
-        bundleDiscountPercent: 0
+        discountBadge: "SAVE 7%",
+        originalPrice: 69.98,
+        bundlePrice: 64.99,
+        savingsAmount: 4.99,
+        perBottlePrice: 32.50,
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6Im5wUEU0MDd1aUp4aW5EMDVkQnYraWc9PSIsInZhbHVlIjoiTkxnajVxWjZncDE0anYwSG1xMkk5U1hUa00xZ0I1a3Q0WmYzVXVXb3h5YUJPcVJkcEs0SEtjaHdHSWNIOHJVViIsIm1hYyI6ImU0MGE2MTAzMWU1NzEyYjIzOWFmYzk1OTc2YzY5YWRhMjdlYWFhOGMxY2Q5MWZiODhjZjQwODhhYTMzMjUyYTUiLCJ0YWciOiIifQ==/checkout/345733624707ebd06fe0402a85ab82b35139273652ba1acd324424843fa89989"
       },
       {
         id: "buy3",
         name: "BUY 3",
+        label: "BEST VALUE",
         subtitle: "3 × SPARKORA Glitter Spray",
         quantity: 3,
         badge: "BEST VALUE",
-        bundleDiscountPercent: 0
+        discountBadge: "SAVE 14%",
+        originalPrice: 104.97,
+        bundlePrice: 89.99,
+        savingsAmount: 14.98,
+        perBottlePrice: 30.00,
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6IkF2b0N5TmVzY1A0QTM3K0dDcjBXZUE9PSIsInZhbHVlIjoiOUMxN0JsMnFMZlAyYlN1dUhmZG1zTUFuRDJwSzM3dUhLSnFCOEtGNmgvaVltNHJhWk1tdnlSczdlVzZ3dVZUYiIsIm1hYyI6IjUzZTIwNmI1YjNkYjk3YWY3NzRhNzc4ODI5Zjk0MmIyNmZjNGY5OTM0YjE2ZmI1OGQ2MzRlZGEwZTE2YjAxZjUiLCJ0YWciOiIifQ==/checkout/74d831e4bf7aa18cc3d213afffd325ab7adb452e4de90be5fe1872b856142141"
       }
     ],
     defaultBundleId: "buy2"

@@ -92,26 +92,28 @@
   }
 
   function computeBundlePricing(bundle) {
-    const unit = config.pricing.unitPrice; // Fixed $34.99
-    const regularTotal = +(unit * bundle.quantity).toFixed(2);
-    const discountPct = bundle.bundleDiscountPercent || 0;
-    const sellingTotal = +(regularTotal * (1 - discountPct / 100)).toFixed(2);
-    const compareUnit =
-      config.pricing.compareAtUnitPrice && config.pricing.compareAtUnitPrice > unit
-        ? config.pricing.compareAtUnitPrice
-        : null;
-    const compareTotal = compareUnit ? +(compareUnit * bundle.quantity).toFixed(2) : regularTotal;
-    const hasDiscount = sellingTotal < compareTotal;
-    const savingsAmount = +(compareTotal - sellingTotal).toFixed(2);
-    const savingsPercent = hasDiscount
-      ? Math.round(((compareTotal - sellingTotal) / compareTotal) * 100)
-      : 0;
+    const regularTotal =
+      typeof bundle.originalPrice === 'number'
+        ? bundle.originalPrice
+        : +(config.pricing.unitPrice * bundle.quantity).toFixed(2);
+    const sellingTotal =
+      typeof bundle.bundlePrice === 'number' ? bundle.bundlePrice : regularTotal;
+    const hasDiscount = sellingTotal < regularTotal;
+    const savingsAmount =
+      typeof bundle.savingsAmount === 'number'
+        ? bundle.savingsAmount
+        : Math.max(0, +(regularTotal - sellingTotal).toFixed(2));
+    const perBottlePrice =
+      typeof bundle.perBottlePrice === 'number'
+        ? bundle.perBottlePrice
+        : +(sellingTotal / bundle.quantity).toFixed(2);
     return {
       regularTotal,
       sellingTotal,
-      compareTotal: hasDiscount ? compareTotal : null,
+      compareTotal: hasDiscount ? regularTotal : null,
       savingsAmount,
-      savingsPercent
+      discountBadge: bundle.discountBadge || null,
+      perBottlePrice
     };
   }
 
@@ -358,15 +360,18 @@
         const isSelected = bundle.id === state.selectedBundleId;
         const priceInfo = computeBundlePricing(bundle);
         const badgeHtml = bundle.badge
-          ? `<span class="bundle-badge">${escapeHTML(bundle.badge)}</span>`
+          ? `<span class="bundle-badge ${bundle.id === 'buy3' ? 'bundle-badge-value' : ''}">${escapeHTML(bundle.badge)}</span>`
+          : '';
+        const discountPillHtml = priceInfo.discountBadge
+          ? `<span class="bundle-discount-pill">${escapeHTML(priceInfo.discountBadge)}</span>`
           : '';
         const compareHtml = priceInfo.compareTotal
           ? `<span class="bundle-compare">${formatMoney(priceInfo.compareTotal)}</span>`
           : '';
         const savingsHtml =
           priceInfo.savingsAmount > 0
-            ? `<span class="bundle-savings">Save ${formatMoney(priceInfo.savingsAmount)} (${priceInfo.savingsPercent}%)</span>`
-            : '';
+            ? `<span class="bundle-savings">Save ${formatMoney(priceInfo.savingsAmount)} • ${formatMoney(priceInfo.perBottlePrice)}/bottle</span>`
+            : `<span class="bundle-per-bottle">${formatMoney(priceInfo.perBottlePrice)}/bottle</span>`;
 
         let shadePickersHtml = '';
         if (isSelected && bundle.quantity > 1) {
@@ -413,7 +418,10 @@
                 <span class="bundle-radio-dot" aria-hidden="true"></span>
                 <img src="${escapeHTML(activeVariant.image)}" alt="" class="bundle-thumb-sm" />
                 <div>
-                  <div class="bundle-title">${escapeHTML(bundle.name)}</div>
+                  <div class="bundle-title-row">
+                    <span class="bundle-title">${escapeHTML(bundle.name)}</span>
+                    ${discountPillHtml}
+                  </div>
                   <div class="bundle-sub">${escapeHTML(bundle.subtitle)}</div>
                 </div>
               </div>
@@ -596,7 +604,8 @@
     }, 350);
     syncBundleShadesLength();
     const priceInfo = computeBundlePricing(bundle);
-    const perBottleSelling = +(priceInfo.sellingTotal / bundle.quantity).toFixed(2);
+    // Keep exact unrounded per-bottle float so 2*32.495 === 64.99 and 3*29.99666... === 89.99
+    const perBottleSelling = priceInfo.sellingTotal / bundle.quantity;
     const regularBottlePrice = config.pricing.unitPrice;
 
     // Group selected shades in this pack so each shade is added with its exact bottle quantity
@@ -605,29 +614,24 @@
       shadeCounts[shadeId] = (shadeCounts[shadeId] || 0) + 1;
     });
 
+    // Replace cart with the selected bundle (only 3 fixed bundle options allowed)
+    state.cart = [];
     Object.entries(shadeCounts).forEach(([shadeId, qtyToAdd]) => {
       const shadeVariant =
         config.product.variants.find((v) => v.id === shadeId) || variant;
       const itemKey = `${shadeId}__${bundle.id}`;
-      const existing = state.cart.find((item) => item.key === itemKey);
-      if (existing) {
-        existing.quantity += qtyToAdd;
-        existing.unitPrice = perBottleSelling;
-        existing.regularPrice = regularBottlePrice;
-      } else {
-        state.cart.push({
-          key: itemKey,
-          productName: config.product.name,
-          bundleId: bundle.id,
-          bundleName: bundle.name,
-          shadeId,
-          shadeSummary: shadeVariant.name,
-          image: shadeVariant.image,
-          regularPrice: regularBottlePrice,
-          unitPrice: perBottleSelling,
-          quantity: qtyToAdd
-        });
-      }
+      state.cart.push({
+        key: itemKey,
+        productName: config.product.name,
+        bundleId: bundle.id,
+        bundleName: bundle.name,
+        shadeId,
+        shadeSummary: shadeVariant.name,
+        image: shadeVariant.image,
+        regularPrice: regularBottlePrice,
+        unitPrice: perBottleSelling,
+        quantity: qtyToAdd
+      });
     });
 
     saveJSON(STORAGE_KEYS.CART, state.cart);
@@ -738,11 +742,7 @@
             </div>
             <p class="cart-item-variant">Shade: ${escapeHTML(item.shadeSummary)} • ${escapeHTML(item.bundleName)}</p>
             <div class="cart-item-bottom">
-              <div class="qty-stepper">
-                <button type="button" data-qty-delta="-1" data-item-idx="${idx}" aria-label="Decrease quantity">−</button>
-                <span>${item.quantity}</span>
-                <button type="button" data-qty-delta="1" data-item-idx="${idx}" aria-label="Increase quantity">+</button>
-              </div>
+              <span class="cart-item-qty">Qty: ${item.quantity}</span>
               <span class="cart-item-price">${formatMoney(item.unitPrice * item.quantity)}</span>
             </div>
           </div>
@@ -754,17 +754,6 @@
       itemsList.querySelectorAll('[data-remove-idx]').forEach((btn) => {
         btn.addEventListener('click', () => {
           state.cart.splice(Number(btn.dataset.removeIdx), 1);
-          saveJSON(STORAGE_KEYS.CART, state.cart);
-          renderCart();
-        });
-      });
-
-      itemsList.querySelectorAll('[data-qty-delta]').forEach((btn) => {
-        btn.addEventListener('click', () => {
-          const idx = Number(btn.dataset.itemIdx);
-          const delta = Number(btn.dataset.qtyDelta);
-          state.cart[idx].quantity += delta;
-          if (state.cart[idx].quantity <= 0) state.cart.splice(idx, 1);
           saveJSON(STORAGE_KEYS.CART, state.cart);
           renderCart();
         });
@@ -878,6 +867,15 @@
     });
 
     document.getElementById('cart-checkout-btn').addEventListener('click', () => {
+      if (state.cart.length === 0) return;
+      const activeBundleId = state.cart[0].bundleId || state.selectedBundleId;
+      const bundle =
+        config.pricing.bundles.find((b) => b.id === activeBundleId) ||
+        getSelectedBundle();
+      if (bundle && bundle.checkoutUrl) {
+        window.location.href = bundle.checkoutUrl;
+        return;
+      }
       closeCartDrawer();
       openCheckoutModal();
     });
