@@ -425,13 +425,13 @@ a {
   z-index: 4;
 }
 
-/* Exactly 3 Image Thumbnails */
+/* Product Image Thumbnails */
 .gallery-thumbs {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(5, 1fr);
   gap: 10px;
   margin-top: 12px;
-  max-width: 320px;
+  max-width: 100%;
 }
 
 .thumb-btn {

@@ -45,7 +45,7 @@ window.SPARKORA_CONFIG = {
         stockCount: null
       }
     ],
-    // Product Image Gallery: ONLY the 3 supplied product images (no videos)
+    // Product Image Gallery (5 product images, no videos)
     galleryImages: [
       {
         src: "Images/Sparkora_Glitter_Spray_Glow_Ad.png",
@@ -61,6 +61,16 @@ window.SPARKORA_CONFIG = {
         src: "Images/Create_product_comparison_advert…_e14ef6be_2K.jpg",
         alt: "SPARKORA Two Shades Endless Sparkle — Silvery and Pink comparison",
         label: "Two Shades"
+      },
+      {
+        src: "Images/sparkora-three-simple-steps.jpg",
+        alt: "SPARKORA Your Sparkle in Three Simple Steps — Shake, Spray, Shine",
+        label: "How to Use"
+      },
+      {
+        src: "Images/sparkora-easy-to-remove.jpg",
+        alt: "SPARKORA Easy to Remove Just Add Water — Water-Removable Shimmer Spray",
+        label: "Easy to Remove"
       }
     ],
     // UGC Videos: Positioned BELOW the FAQ section (never inside the product image gallery)
