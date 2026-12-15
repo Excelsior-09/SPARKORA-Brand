@@ -28,7 +28,7 @@ window.SPARKORA_CONFIG = {
     variants: [
       {
         id: "silvery",
-        name: "SILVERY",
+        name: "Diamond Light Star River",
         label: "Silver glitter aesthetic",
         swatchColor: "linear-gradient(135deg, #F5F7FA 0%, #C3CFE2 50%, #9BA8C0 100%)",
         image: "assets/variant-silvery.jpg",
@@ -37,7 +37,7 @@ window.SPARKORA_CONFIG = {
       },
       {
         id: "pink",
-        name: "PINK",
+        name: "Ice Peach Nude Pink",
         label: "Pink glitter aesthetic",
         swatchColor: "linear-gradient(135deg, #FF9CE3 0%, #D94CA9 55%, #8E2DE2 100%)",
         image: "assets/variant-pink.jpg",
@@ -112,7 +112,11 @@ window.SPARKORA_CONFIG = {
         bundlePrice: 34.99,
         savingsAmount: 0,
         perBottlePrice: 34.99,
-        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik5ZYzUweDZ5VUg3ZnZQOUFaQWNmL0E9PSIsInZhbHVlIjoiT0dkbXdOemh0encyMDlPYWlkRjErLzZDS29JOXN0RW92aXVsL05SbU5tbUVkSjZWMjRJZHF0ZGlIM2hJZE9OaSIsIm1hYyI6IjkyODUwN2FlZTU0MjEwMzI4ODE5NTRlZDMwNWIxYmMyYWFkYTJkZjhlMjAzNzIyMDdlZGFiOTY4ZGM1MWMwMTYiLCJ0YWciOiIifQ==/checkout/721d5b66365237b44871f04dc26fccab96e3f4c8385efbad1519f8ded24a570f"
+        checkoutUrls: {
+          "1-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6InZYMmRUQXZKQU9FY3dGU2JSeElQbUE9PSIsInZhbHVlIjoiZTV2RHlzeXJzOEpXc0lFREc5cjUraEdpOGNPSEhLYTV5cnB6dTdwWTRhWnlERnpxdGFLREF4SUtvRnEyVGpJcCIsIm1hYyI6IjY5ZDdmOGIzNTNkNjk2MDFiNGMzOGUzZDQwNjViOWQzYTBlMjZjYjQyNWNjYzFhNTFkMTlmMjk4MGVlZDRlMWIiLCJ0YWciOiIifQ==/checkout/2c14912a4242343c67c9f359b8a14dad316d26543c437cc7550802a8f390d807",
+          "0-1": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik91dU0rdW9EeW43WlpkdzZIZk1zTGc9PSIsInZhbHVlIjoiZXRpUU05bTlQVTgvMitHL1MzRStQU0J6S0JkMXlHTkU2S1Z2RGlNT1BRMElpRjhzdEljUmhteUxzbitHcjhpSCIsIm1hYyI6Ijk1OWE0Zjc5ZWEzOTJhZWQ5YzYyY2VhZDU1ZjZhNWUyMzc2NzgwZTYyNmY0NzIwZjJjYTk5MTJjYzI2NmRlYmUiLCJ0YWciOiIifQ==/checkout/a8a1d0119866266856d7f11caf5a8157501d86b771cdadfe04a6a333f66012a4"
+        },
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6InZYMmRUQXZKQU9FY3dGU2JSeElQbUE9PSIsInZhbHVlIjoiZTV2RHlzeXJzOEpXc0lFREc5cjUraEdpOGNPSEhLYTV5cnB6dTdwWTRhWnlERnpxdGFLREF4SUtvRnEyVGpJcCIsIm1hYyI6IjY5ZDdmOGIzNTNkNjk2MDFiNGMzOGUzZDQwNjViOWQzYTBlMjZjYjQyNWNjYzFhNTFkMTlmMjk4MGVlZDRlMWIiLCJ0YWciOiIifQ==/checkout/2c14912a4242343c67c9f359b8a14dad316d26543c437cc7550802a8f390d807"
       },
       {
         id: "buy2",
@@ -126,6 +130,11 @@ window.SPARKORA_CONFIG = {
         bundlePrice: 64.99,
         savingsAmount: 4.99,
         perBottlePrice: 32.50,
+        checkoutUrls: {
+          "2-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6InB6V24veGRZZklGdnpJVTVsNFFjS0E9PSIsInZhbHVlIjoidUFUdzB4NjU4aW5CbDMyL1FyaEtwME5FLzIydFpiUjFXT2JLNUVLUDEzbzVubHp5Yk9kSGZHMzdFOUtFUmRBNiIsIm1hYyI6IjQ3NDg4ZDZlMGRmODhhMDFkMGE5ZDliMDUyMjQxMjY1MzBlOTQ0M2JiZDU3ZmQwNzE5YmUxYTgwNTY3M2QzMDgiLCJ0YWciOiIifQ==/checkout/208b47a68082cfffc361c7a69a9ac1e9353881e3c31d18e9994026966ff9e5ea",
+          "0-2": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Inp3OFFTdTdydG5Mbm5DL2xhcGdubmc9PSIsInZhbHVlIjoiZEtVZjdEbFNoYkp3eklGbmsvTE1IS0lnUHRxRGtzay9pS3dWQVM4Z3hFLzMxazhnT1dGakd3WnBnTzZaVlZkdCIsIm1hYyI6IjgyODdkZGNkNWNmYzBjZTI1MmIyODRlNmQ2MDNhZGFkMzVkMDgzYmZkNDYwYjcyM2FmOTM1MTFiMjRjM2VlYjAiLCJ0YWciOiIifQ==/checkout/3f6f26314ee86ded3938733d0200b7805bc398b32136b3a4deb7d2b4d8560797",
+          "1-1": "https://d7d5419c941d.myxpage.shop/eyJpdiI6IndzcVkyYUJMTGJISXdXNUd2RmRQK1E9PSIsInZhbHVlIjoiYzZTRFNFbjFBSFZ0N3hwS3hOTURBbysxTXBzNlhDN0U4TjNtVkZ3MUcvZ3RtU0Z2dkEwZXB4a0ZBQ2czb2VtQSIsIm1hYyI6IjU2MmFjNDJiNzNmYWNlODYwYWU0ZjFjMDMwNjBmNzRhZWNlZTk0ODJhOThkMjNkYjU0YjQxYTk4MmYzNzNhNjIiLCJ0YWciOiIifQ==/checkout/503c2e61acb5fba634eb722c873b13a299def9e969d5a6727c585f2c607ea6fc"
+        },
         checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6IndzcVkyYUJMTGJISXdXNUd2RmRQK1E9PSIsInZhbHVlIjoiYzZTRFNFbjFBSFZ0N3hwS3hOTURBbysxTXBzNlhDN0U4TjNtVkZ3MUcvZ3RtU0Z2dkEwZXB4a0ZBQ2czb2VtQSIsIm1hYyI6IjU2MmFjNDJiNzNmYWNlODYwYWU0ZjFjMDMwNjBmNzRhZWNlZTk0ODJhOThkMjNkYjU0YjQxYTk4MmYzNzNhNjIiLCJ0YWciOiIifQ==/checkout/503c2e61acb5fba634eb722c873b13a299def9e969d5a6727c585f2c607ea6fc"
       },
       {
@@ -140,7 +149,13 @@ window.SPARKORA_CONFIG = {
         bundlePrice: 89.99,
         savingsAmount: 14.98,
         perBottlePrice: 30.00,
-        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6IkF2b0N5TmVzY1A0QTM3K0dDcjBXZUE9PSIsInZhbHVlIjoiOUMxN0JsMnFMZlAyYlN1dUhmZG1zTUFuRDJwSzM3dUhLSnFCOEtGNmgvaVltNHJhWk1tdnlSczdlVzZ3dVZUYiIsIm1hYyI6IjUzZTIwNmI1YjNkYjk3YWY3NzRhNzc4ODI5Zjk0MmIyNmZjNGY5OTM0YjE2ZmI1OGQ2MzRlZGEwZTE2YjAxZjUiLCJ0YWciOiIifQ==/checkout/74d831e4bf7aa18cc3d213afffd325ab7adb452e4de90be5fe1872b856142141"
+        checkoutUrls: {
+          "3-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6IjFRaEwxWFJZcElRbno2TXRYNW82Y3c9PSIsInZhbHVlIjoiNGNpMUl4ZTB1Sk02VEtBTk1yY0NwU1o4dmw5UjZCOHZxY3hVcWxyMTFNTklCZmsyRjRCQzhGcVQ3THdsRy9VTyIsIm1hYyI6IjVhMDQzZDBiNTg0N2VjODhiNDZiNmE0MjY2OWNiODEwYzFlNzYxN2M3ODA5Y2I0OWEzNmZjOGRmMjA4MjUzMGEiLCJ0YWciOiIifQ==/checkout/3b194f06a83bba5f5b1e879c7e3c864c21347998857968c8e5585dfd02bab955",
+          "0-3": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik5NZTU2SHZ3cFN1dWl1Qy9IbWtCeWc9PSIsInZhbHVlIjoiNGJ0UUV6Tm51dVdleDlPbnhjNSs2Znp3TVh2SGlyaXNmN2IyRndXUEJvTHdQWU5tWll5ajNUS1dWbXRyM3NmVCIsIm1hYyI6IjRjNTAzZDI1NTJhODg1NjIyNTA1MzEwYjE0NDhlNjJhOWRkZWMwZmIyYTc0YzJhYTc3N2QzMDUzNDRjMDM4MWMiLCJ0YWciOiIifQ==/checkout/bf5db67c5c024c51416e15ab5a193dbd78fa151b9d1069d4511a9d9596c1c164",
+          "2-1": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ikh6dHhkZFZodkRJU3AvREVxTmpJM3c9PSIsInZhbHVlIjoiQkpNU1NtNy9LaDlYNm81UEdPekJYTFhwUkVvUzh4ZlZzem83MWU4SDRUeGpjYWhXZEdVSHhabTVReGp0aitmZyIsIm1hYyI6ImVjYjlmNDAzYjk3NWVjZGNkYTE1NDg2OWI1ZWJhMTI5OGIzNTRjMjY2ZTJiMDkyNDE5NDE2MWI0MjQyMDI3ZTUiLCJ0YWciOiIifQ==/checkout/b4aaca407175b6b9d2f8a5d30c2d13f1a24694cbfc91cda704fb4b77ab34307b",
+          "1-2": "https://d7d5419c941d.myxpage.shop/eyJpdiI6IjNmRDZaR2hhVGYvbmdWK2h2Ykh0YWc9PSIsInZhbHVlIjoiMVNRTW5WVVJJTWlydHE2MWlkL1VwQ25lRTYrWHBxbDQxZmV1MGUycnJkbTlhVUR3VXEvemdrcU83ZGh3dzFJMCIsIm1hYyI6ImI1NTE1NjVlZDNkOGEwOTBkNmFhMjQ4NmMyZTJlOTg5OGJjNTI2MmJmZTBmZDdhMjYyODcxNTdlZTgzYmM5MjEiLCJ0YWciOiIifQ==/checkout/1e4f36f4071d34a8075321e180cff83bab2d3e5e8c18f9746eb4f167f31c0f2a"
+        },
+        checkoutUrl: "https://d7d5419c941d.myxpage.shop/eyJpdiI6IjFRaEwxWFJZcElRbno2TXRYNW82Y3c9PSIsInZhbHVlIjoiNGNpMUl4ZTB1Sk02VEtBTk1yY0NwU1o4dmw5UjZCOHZxY3hVcWxyMTFNTklCZmsyRjRCQzhGcVQ3THdsRy9VTyIsIm1hYyI6IjVhMDQzZDBiNTg0N2VjODhiNDZiNmE0MjY2OWNiODEwYzFlNzYxN2M3ODA5Y2I0OWEzNmZjOGRmMjA4MjUzMGEiLCJ0YWciOiIifQ==/checkout/3b194f06a83bba5f5b1e879c7e3c864c21347998857968c8e5585dfd02bab955"
       }
     ],
     defaultBundleId: "buy2"

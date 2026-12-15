@@ -92,6 +92,7 @@
   }
 
   function computeBundlePricing(bundle) {
+
     const regularTotal =
       typeof bundle.originalPrice === 'number'
         ? bundle.originalPrice
@@ -487,7 +488,7 @@
       const pct = Math.round(
         ((config.pricing.compareAtUnitPrice - config.pricing.unitPrice) /
           config.pricing.compareAtUnitPrice) *
-          100
+        100
       );
       compareEl.textContent = formatMoney(config.pricing.compareAtUnitPrice);
       compareEl.hidden = false;
@@ -686,8 +687,8 @@
       state.cart.length === 0
         ? 0
         : freeShippingUnlocked
-        ? 0
-        : config.shipping.standardShippingCost || 0;
+          ? 0
+          : config.shipping.standardShippingCost || 0;
 
     const total = +(afterDiscount + shippingCost).toFixed(2);
     return {
@@ -815,8 +816,8 @@
       state.cart.length === 0
         ? '—'
         : totals.shippingCost === 0
-        ? 'FREE'
-        : formatMoney(totals.shippingCost);
+          ? 'FREE'
+          : formatMoney(totals.shippingCost);
     document.getElementById('cart-total-val').textContent = formatMoney(totals.total);
 
     const estEl = document.getElementById('cart-delivery-estimate');
@@ -872,9 +873,21 @@
       const bundle =
         config.pricing.bundles.find((b) => b.id === activeBundleId) ||
         getSelectedBundle();
-      if (bundle && bundle.checkoutUrl) {
-        window.location.href = bundle.checkoutUrl;
-        return;
+      if (bundle) {
+        let silveryCount = 0;
+        let pinkCount = 0;
+        state.cart.forEach((item) => {
+          if (item.shadeId === 'silvery') silveryCount += item.quantity;
+          if (item.shadeId === 'pink') pinkCount += item.quantity;
+        });
+        const comboKey = `${silveryCount}-${pinkCount}`;
+        const targetUrl =
+          (bundle.checkoutUrls && bundle.checkoutUrls[comboKey]) ||
+          bundle.checkoutUrl;
+        if (targetUrl) {
+          window.location.href = targetUrl;
+          return;
+        }
       }
       closeCartDrawer();
       openCheckoutModal();
@@ -1020,6 +1033,7 @@
       .join('');
 
     // Display genuine reviews first, followed by clearly labeled Sample Preview cards
+
     const displayList = [...genuine.slice().reverse(), ...config.samplePreviewReviews];
     const totalPages = Math.max(1, Math.ceil(displayList.length / state.reviewsPerPage));
     if (state.reviewsPage > totalPages) state.reviewsPage = 1;
@@ -1148,11 +1162,11 @@
       <strong>Order Summary (${state.cart.reduce((s, i) => s + i.quantity, 0)} items)</strong>
       <div style="margin-top:6px;">
         ${state.cart
-          .map(
-            (i) =>
-              `<div>${i.quantity} × ${escapeHTML(i.bundleName)} (${escapeHTML(i.shadeSummary)}) — ${formatMoney(i.unitPrice * i.quantity)}</div>`
-          )
-          .join('')}
+        .map(
+          (i) =>
+            `<div>${i.quantity} × ${escapeHTML(i.bundleName)} (${escapeHTML(i.shadeSummary)}) — ${formatMoney(i.unitPrice * i.quantity)}</div>`
+        )
+        .join('')}
       </div>
       <div style="margin-top:8px;font-weight:800;">Total: ${formatMoney(totals.total)}</div>
     `;
