@@ -11,8 +11,8 @@ window.SPARKORA_CONFIG = {
     slogan: "LET YOUR GLOW SPEAK.",
     tagline: "YOUR GLOW. YOUR MOMENT.",
     supportEmail: "admin@toumitrading.org",
-    currencySymbol: "$",
-    currencyCode: "USD",
+    currencySymbol: "£",
+    currencyCode: "GBP",
     announcement: {
       enabled: true,
       text: "YOUR NEXT FAVORITE BEAUTY ESSENTIAL IS HERE",
@@ -97,7 +97,7 @@ window.SPARKORA_CONFIG = {
   },
 
   pricing: {
-    unitPrice: 34.99,
+    unitPrice: 27.25,
     compareAtUnitPrice: null,
     bundles: [
       {
@@ -108,10 +108,10 @@ window.SPARKORA_CONFIG = {
         quantity: 1,
         badge: "SINGLE BOTTLE",
         discountBadge: null,
-        originalPrice: 34.99,
-        bundlePrice: 34.99,
+        originalPrice: 27.25,
+        bundlePrice: 27.25,
         savingsAmount: 0,
-        perBottlePrice: 34.99,
+        perBottlePrice: 27.25,
         checkoutUrls: {
           "1-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6InZYMmRUQXZKQU9FY3dGU2JSeElQbUE9PSIsInZhbHVlIjoiZTV2RHlzeXJzOEpXc0lFREc5cjUraEdpOGNPSEhLYTV5cnB6dTdwWTRhWnlERnpxdGFLREF4SUtvRnEyVGpJcCIsIm1hYyI6IjY5ZDdmOGIzNTNkNjk2MDFiNGMzOGUzZDQwNjViOWQzYTBlMjZjYjQyNWNjYzFhNTFkMTlmMjk4MGVlZDRlMWIiLCJ0YWciOiIifQ==/checkout/2c14912a4242343c67c9f359b8a14dad316d26543c437cc7550802a8f390d807",
           "0-1": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik91dU0rdW9EeW43WlpkdzZIZk1zTGc9PSIsInZhbHVlIjoiZXRpUU05bTlQVTgvMitHL1MzRStQU0J6S0JkMXlHTkU2S1Z2RGlNT1BRMElpRjhzdEljUmhteUxzbitHcjhpSCIsIm1hYyI6Ijk1OWE0Zjc5ZWEzOTJhZWQ5YzYyY2VhZDU1ZjZhNWUyMzc2NzgwZTYyNmY0NzIwZjJjYTk5MTJjYzI2NmRlYmUiLCJ0YWciOiIifQ==/checkout/a8a1d0119866266856d7f11caf5a8157501d86b771cdadfe04a6a333f66012a4"
@@ -126,10 +126,10 @@ window.SPARKORA_CONFIG = {
         quantity: 2,
         badge: "MOST POPULAR",
         discountBadge: "SAVE 7%",
-        originalPrice: 69.98,
-        bundlePrice: 64.99,
-        savingsAmount: 4.99,
-        perBottlePrice: 32.50,
+        originalPrice: 54.50,
+        bundlePrice: 50.62,
+        savingsAmount: 3.88,
+        perBottlePrice: 25.31,
         checkoutUrls: {
           "2-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6InB6V24veGRZZklGdnpJVTVsNFFjS0E9PSIsInZhbHVlIjoidUFUdzB4NjU4aW5CbDMyL1FyaEtwME5FLzIydFpiUjFXT2JLNUVLUDEzbzVubHp5Yk9kSGZHMzdFOUtFUmRBNiIsIm1hYyI6IjQ3NDg4ZDZlMGRmODhhMDFkMGE5ZDliMDUyMjQxMjY1MzBlOTQ0M2JiZDU3ZmQwNzE5YmUxYTgwNTY3M2QzMDgiLCJ0YWciOiIifQ==/checkout/208b47a68082cfffc361c7a69a9ac1e9353881e3c31d18e9994026966ff9e5ea",
           "0-2": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Inp3OFFTdTdydG5Mbm5DL2xhcGdubmc9PSIsInZhbHVlIjoiZEtVZjdEbFNoYkp3eklGbmsvTE1IS0lnUHRxRGtzay9pS3dWQVM4Z3hFLzMxazhnT1dGakd3WnBnTzZaVlZkdCIsIm1hYyI6IjgyODdkZGNkNWNmYzBjZTI1MmIyODRlNmQ2MDNhZGFkMzVkMDgzYmZkNDYwYjcyM2FmOTM1MTFiMjRjM2VlYjAiLCJ0YWciOiIifQ==/checkout/3f6f26314ee86ded3938733d0200b7805bc398b32136b3a4deb7d2b4d8560797",
@@ -145,10 +145,10 @@ window.SPARKORA_CONFIG = {
         quantity: 3,
         badge: "BEST VALUE",
         discountBadge: "SAVE 14%",
-        originalPrice: 104.97,
-        bundlePrice: 89.99,
-        savingsAmount: 14.98,
-        perBottlePrice: 30.00,
+        originalPrice: 81.75,
+        bundlePrice: 70.09,
+        savingsAmount: 11.66,
+        perBottlePrice: 23.36,
         checkoutUrls: {
           "3-0": "https://d7d5419c941d.myxpage.shop/eyJpdiI6IjFRaEwxWFJZcElRbno2TXRYNW82Y3c9PSIsInZhbHVlIjoiNGNpMUl4ZTB1Sk02VEtBTk1yY0NwU1o4dmw5UjZCOHZxY3hVcWxyMTFNTklCZmsyRjRCQzhGcVQ3THdsRy9VTyIsIm1hYyI6IjVhMDQzZDBiNTg0N2VjODhiNDZiNmE0MjY2OWNiODEwYzFlNzYxN2M3ODA5Y2I0OWEzNmZjOGRmMjA4MjUzMGEiLCJ0YWciOiIifQ==/checkout/3b194f06a83bba5f5b1e879c7e3c864c21347998857968c8e5585dfd02bab955",
           "0-3": "https://d7d5419c941d.myxpage.shop/eyJpdiI6Ik5NZTU2SHZ3cFN1dWl1Qy9IbWtCeWc9PSIsInZhbHVlIjoiNGJ0UUV6Tm51dVdleDlPbnhjNSs2Znp3TVh2SGlyaXNmN2IyRndXUEJvTHdQWU5tWll5ajNUS1dWbXRyM3NmVCIsIm1hYyI6IjRjNTAzZDI1NTJhODg1NjIyNTA1MzEwYjE0NDhlNjJhOWRkZWMwZmIyYTc0YzJhYTc3N2QzMDUzNDRjMDM4MWMiLCJ0YWciOiIifQ==/checkout/bf5db67c5c024c51416e15ab5a193dbd78fa151b9d1069d4511a9d9596c1c164",

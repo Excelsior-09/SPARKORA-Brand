@@ -3,11 +3,11 @@
 
   const DEFAULT_CONFIG = JSON.parse(JSON.stringify(window.SPARKORA_CONFIG));
   const STORAGE_KEYS = {
-    CART: 'sparkora_cart_v2',
-    DISCOUNT: 'sparkora_discount_v2',
+    CART: 'sparkora_cart_v3',
+    DISCOUNT: 'sparkora_discount_v3',
     REVIEWS: 'sparkora_genuine_reviews_v2',
     ORDERS: 'sparkora_orders_v2',
-    CONFIG_OVERRIDE: 'sparkora_config_override_v2'
+    CONFIG_OVERRIDE: 'sparkora_config_override_v3'
   };
 
   let config = loadMergedConfig();
